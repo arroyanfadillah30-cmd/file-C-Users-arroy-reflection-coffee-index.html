@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflection Coffee - Brewed with Passion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Reflection Coffee</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Reflection Coffee</h1>
+            <p class="hero-tagline">Brewed with Passion</p>
+            <a href="#menu" class="cta-button">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <div class="menu-container">
+                <!-- Coffee Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Coffee</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Americano</h4>
+                                <p class="item-price">Rp 8.000</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Gula Aren Latte</h4>
+                                <p class="item-price">Rp 12.000</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Spanish Coffee Latte</h4>
+                                <p class="item-price">Rp 12.000</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Caramel Macchiato</h4>
+                                <p class="item-price">Rp 15.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Non-Coffee Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Non-Coffee</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Milk Tea</h4>
+                                <p class="item-price">Rp 12.000</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-content">
+                                <h4 class="item-name">Matcha Latte</h4>
+                                <p class="item-price">Rp 12.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    At Reflection Coffee, we believe in the simple beauty of a perfectly brewed cup. 
+                    Our passion lies in sourcing the finest quality beans and crafting each beverage 
+                    with care and attention to detail.
+                </p>
+                <p class="about-text">
+                    We embrace a modern, minimalist approach to coffee culture—where quality speaks 
+                    louder than complexity. Every sip reflects our commitment to excellence and our 
+                    love for the craft of coffee making.
+                </p>
+                <p class="about-text">
+                    Join us in celebrating the art of coffee, one cup at a time.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/6281779117863" class="social-button whatsapp" target="_blank" rel="noopener noreferrer">
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://instagram.com/reflectioncoffee" class="social-button instagram" target="_blank" rel="noopener noreferrer">
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Reflection Coffee. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
